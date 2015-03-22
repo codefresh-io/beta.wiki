@@ -1,1 +1,48 @@
-Getting started...
+## Login
+
+Authenticate at http://beta.codefresh.io using your GitHub account.
+
+![login](http://images.codefresh.io.s3.amazonaws.com/getting-started/login-with-github.png)
+
+## Browse your repos
+
+Select a repo (and specific branch/commit as desired) and click the `code` button.
+
+![open](http://images.codefresh.io.s3.amazonaws.com/getting-started/projects.png)
+
+## Open a workspace
+
+When you click the `code` button, your workspace will be launched.
+
+![open](http://images.codefresh.io.s3.amazonaws.com/getting-started/launching.png)
+
+## Things to know
+
+The private beta does not yet support all the features of our public Labs. Please note the following:
+
+##### npm install
+
+Unlike our public Labs beta, the private beta does not automatically run `npm install`. You will need to run it manually in the terminal. However, make sure to note the next section about `NODE_ENV`.
+
+##### NODE_ENV
+
+`NODE_ENV` is set to production. If you have `devDependencies` in your `package.json` that you want to install (to run tests, for example), make sure to explicitly set it to `development` before installing.
+
+    NODE_ENV=development npm install
+
+##### Setting the port
+
+A public port is exposed for you to test and is displayed at the top left in the following screenshot. However, the `PORT` environment variable is not currently being set. Make sure to explicitly provide it when running your app.
+
+    PORT=9000 npm start
+
+or
+
+    PORT=9000 node <module>
+
+![port](http://images.codefresh.io.s3.amazonaws.com/getting-started/port-assignment.png)
+
+
+
+
+
