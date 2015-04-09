@@ -1,6 +1,6 @@
 ## Login
 
-![codefresh](https://www.dropbox.com/s/mdbsc4r3qek6t6i/codefresh_logo.png?dl=0)
+![codefresh](https://dl.dropboxusercontent.com/u/7079908/public_images/codefresh_logo.png)
 
 Authenticate at http://beta.codefresh.io using your GitHub account.
 
