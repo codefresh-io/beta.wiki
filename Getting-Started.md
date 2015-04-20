@@ -1,6 +1,8 @@
 * [[Login|https://github.com/codefresh-io/beta/wiki/Getting-Started#login]]
 * [[Browse repos|https://github.com/codefresh-io/beta/wiki/Getting-Started#browse-your-repos]]
-* [[Repo settings|https://github.com/codefresh-io/beta/wiki/Getting-Started#repo-settings]]
+* [[Repo's settings|https://github.com/codefresh-io/beta/wiki/Getting-Started#repo-settings]]
+* [[Launching repo's branch \ PR \ commit|https://github.com/codefresh-io/beta/wiki/Getting-Started#repo-settings]]
+* [[IDE and Terminal|https://github.com/codefresh-io/beta/wiki/Getting-Started#repo-settings]]
 
 ## Login
 
