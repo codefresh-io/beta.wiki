@@ -6,9 +6,9 @@ Authenticate at http://beta.codefresh.io using your **GitHub** or **Bitbucket** 
 
 ## Browse your repos
 
-Browse your public & private repos in either grid or list view. Switch between views using the View mode button ![View-Grid](https://dl.dropboxusercontent.com/u/7079908/public_images/view-grid.png).
+Browse your public & private repos in either grid or list view. Switch between views using the View mode button ![View-Mode](https://dl.dropboxusercontent.com/u/7079908/public_images/view-mode.png).
 
-![open](https://dl.dropboxusercontent.com/u/7079908/public_images/Repo-Grid-View.png)
+![browse-grid](https://dl.dropboxusercontent.com/u/7079908/public_images/Repo-Grid-View.png)
 
 ## Open a workspace
 
