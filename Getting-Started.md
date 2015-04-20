@@ -1,3 +1,6 @@
+* [[Login|internal-ref]
+* [[Browse repos|internal-ref]]
+
 ## Login
 
 Authenticate at http://beta.codefresh.io using your **GitHub** or **Bitbucket** account.
