@@ -1,8 +1,8 @@
 ## Login
 
-Authenticate at http://beta.codefresh.io using your GitHub account.
+Authenticate at http://beta.codefresh.io using your **GitHub** or **Bitbucket** account.
 
-![login](http://images.codefresh.io.s3.amazonaws.com/getting-started/login-with-github.png)
+![login](https://dl.dropboxusercontent.com/u/7079908/public_images/Login.png)
 
 ## Browse your repos
 
