@@ -1,5 +1,5 @@
-* [[Login|internal-ref]
-* [[Browse repos|internal-ref]]
+* [[Login|https://github.com/codefresh-io/beta/wiki/Getting-Started#login]]
+* [[Browse repos|https://github.com/codefresh-io/beta/wiki/Getting-Started#browse-your-repos]]
 
 ## Login
 
@@ -14,6 +14,8 @@ Browse your public & private repos in either grid or list view. Switch between v
 ![browse-grid](https://dl.dropboxusercontent.com/u/7079908/public_images/Repo-Grid-View.png)
 ######**List View**
 ![browse-grid](https://dl.dropboxusercontent.com/u/7079908/public_images/repo-list-view.png)
+
+## Repo Settings
 
 ## Open a workspace
 
