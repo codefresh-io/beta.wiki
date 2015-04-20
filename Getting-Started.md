@@ -17,7 +17,7 @@ Browse your public & private repos in either grid or list view. Switch between v
 ![browse-grid](https://dl.dropboxusercontent.com/u/7079908/public_images/repo-list-view.png)
 
 ## Repo Settings
-Click on the ![Settings](https://dl.dropboxusercontent.com/u/7079908/public_images/settings-icon1.png)
+Click on the ![Settings](https://dl.dropboxusercontent.com/u/7079908/public_images/settings-icon.png)
 ## Open a workspace
 
 When you click the `code` button, your workspace will be launched.
