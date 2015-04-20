@@ -17,7 +17,16 @@ Browse your public & private repos in either grid or list view. Switch between v
 ![browse-grid](https://dl.dropboxusercontent.com/u/7079908/public_images/repo-list-view.png)
 
 ## Repo Settings
-Click on the ![Settings](https://dl.dropboxusercontent.com/u/7079908/public_images/settings-icon.png)
+Click on the ![Settings](https://dl.dropboxusercontent.com/u/7079908/public_images/settings-icon.png) button to get to the repo setting. In the repo settings you can:
+* Configure the launch configuration
+* Set the auto start script
+* Set environment variables
+* Configure the container open ports
+
+###### Configure the launch configuration
+###### Set the auto start script
+![settings-autostart](https://dl.dropboxusercontent.com/u/7079908/public_images/settings-autostart.png) 
+
 ## Open a workspace
 
 When you click the `code` button, your workspace will be launched.
@@ -49,7 +58,6 @@ or
     PORT=9000 node <module>
 
 ![port](http://images.codefresh.io.s3.amazonaws.com/getting-started/port-assignment.png)
-
 
 
 
