@@ -6,9 +6,9 @@ Authenticate at http://beta.codefresh.io using your **GitHub** or **Bitbucket** 
 
 ## Browse your repos
 
-Select a repo (and specific branch/commit as desired) and click the `code` button.
+Browse your public & private repos in either grid or list view. Switch between views using the View mode button ![View-Grid](https://dl.dropboxusercontent.com/u/7079908/public_images/view-grid.png).
 
-![open](http://images.codefresh.io.s3.amazonaws.com/getting-started/projects.png)
+![open](https://dl.dropboxusercontent.com/u/7079908/public_images/Repo-Grid-View.png)
 
 ## Open a workspace
 
