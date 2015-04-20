@@ -1,5 +1,6 @@
 * [[Login|https://github.com/codefresh-io/beta/wiki/Getting-Started#login]]
 * [[Browse repos|https://github.com/codefresh-io/beta/wiki/Getting-Started#browse-your-repos]]
+* [[Repo settings|https://github.com/codefresh-io/beta/wiki/Getting-Started#repo-settings]]
 
 ## Login
 
@@ -16,7 +17,7 @@ Browse your public & private repos in either grid or list view. Switch between v
 ![browse-grid](https://dl.dropboxusercontent.com/u/7079908/public_images/repo-list-view.png)
 
 ## Repo Settings
-
+Click on the ![Settings](https://dl.dropboxusercontent.com/u/7079908/public_images/settings-icon1.png)
 ## Open a workspace
 
 When you click the `code` button, your workspace will be launched.
@@ -48,7 +49,6 @@ or
     PORT=9000 node <module>
 
 ![port](http://images.codefresh.io.s3.amazonaws.com/getting-started/port-assignment.png)
-
 
 
 
