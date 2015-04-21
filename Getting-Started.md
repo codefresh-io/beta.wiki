@@ -1,8 +1,8 @@
 * [[Login|https://github.com/codefresh-io/beta/wiki/Getting-Started#login]]
 * [[Browse repos|https://github.com/codefresh-io/beta/wiki/Getting-Started#browse-your-repos]]
 * [[Repo's settings|https://github.com/codefresh-io/beta/wiki/Getting-Started#repo-settings]]
-   * [[Launch default branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-default-branch-master]]
-   * [[Launch default branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-default-branch-master]]
+   * [[Setting up launch configuration|https://github.com/codefresh-io/beta/wiki/Getting-Started#setting-up-launch-configuration]]
+   * [[Setting up default branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-default-branch-master]]
    * [[Launch default branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-default-branch-master]]
 * [[Launching repo's branch \ PR \ commit|https://github.com/codefresh-io/beta/wiki/Getting-Started#repo-settings]]
    * [[Launch default branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-default-branch-master]]
@@ -31,9 +31,9 @@ Click on the ![Settings](https://dl.dropboxusercontent.com/u/7079908/public_imag
 * Set environment variables
 * Configure the container open ports
 
-###### Configure the launch configuration
+###### Setting up launch configuration
 ![settings-autostart](https://dl.dropboxusercontent.com/u/7079908/public_images/settings-launchconfiguration.png) 
-###### Set the auto start script
+###### Setting up auto start script
 ![settings-autostart](https://dl.dropboxusercontent.com/u/7079908/public_images/settings-autostart.png) 
 
 ## Launching repo's branch \ PR \ commit
