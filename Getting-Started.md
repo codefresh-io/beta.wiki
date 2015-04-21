@@ -36,7 +36,8 @@ Click on the ![Settings](https://dl.dropboxusercontent.com/u/7079908/public_imag
 ###### Setting up auto start script
 ![settings-autostart](https://dl.dropboxusercontent.com/u/7079908/public_images/settings-autostart.png) 
 ###### Environment variables
-Add environment variables by entering the variable name, value then click on ![add-button](https://dl.dropboxusercontent.com/u/7079908/public_images/add-button.png) and ![save-button](https://dl.dropboxusercontent.com/u/7079908/public_images/save-button.png)
+Add environment variables by entering the variable's name & value then click Add and save changes.
+ 
 ![environment-variables](https://dl.dropboxusercontent.com/u/7079908/public_images/environment-variables.png) 
 ## Launching repo's branch \ PR \ commit
 
