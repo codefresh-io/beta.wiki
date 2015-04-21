@@ -9,7 +9,8 @@
    * [[Launch specific branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-specific-branch]]
    * [Launch commit](#launching-commit)
 * [IDE and Terminal](https://github.com/codefresh-io/beta/wiki/Getting-Started#ide-and-terminal)
-* [Things to know]()
+* [Things to know](#things-to-know)
+
 ## Login
 
 Authenticate at http://beta.codefresh.io using your **GitHub** or **Bitbucket** account.
