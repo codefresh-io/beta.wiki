@@ -3,7 +3,7 @@
 * [[Repo's settings|https://github.com/codefresh-io/beta/wiki/Getting-Started#repo-settings]]
    * [[Setting up launch configuration|https://github.com/codefresh-io/beta/wiki/Getting-Started#setting-up-launch-configuration]]
    * [[Setting up auto start script|https://github.com/codefresh-io/beta/wiki/Getting-Started#setting-up-auto-start-script]]
-   * [[Environment variables|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-default-branch-master]]
+   * [[Environment variables|https://github.com/codefresh-io/beta/wiki/Getting-Started#environment-variables]]
 * [[Launching repo's branch \ PR \ commit|https://github.com/codefresh-io/beta/wiki/Getting-Started#repo-settings]]
    * [[Launch default branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-default-branch-master]]
    * [[Launch specific branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-default-branch-master]]
