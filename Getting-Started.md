@@ -40,6 +40,9 @@ Click on the ![Settings](https://dl.dropboxusercontent.com/u/7079908/public_imag
 Add environment variables by entering the variable's name & value then click Add and save changes.
  
 ![environment-variables](https://dl.dropboxusercontent.com/u/7079908/public_images/environment-variables.png) 
+
+you may change the environment variables also from within the IDE. For more info please refer to [IDE & Terminal](https://github.com/codefresh-io/beta/wiki/Getting-Started#ide-and-terminal)
+
 ## Launching repo's branch \ PR \ commit
 
 You may choose to launch the default branch (master), specific branch or any individual commit (SHA).
@@ -64,6 +67,10 @@ Use the IDE & Terminal interface to interact with your docker container. you can
 
 ![IDE](https://dl.dropboxusercontent.com/u/7079908/public_images/IDE.png)
 
+As of version 0.0.8 you may change the `launch configuration` settings and `environment variables` in the IDE. 
+
+![Open launch settings](https://dl.dropboxusercontent.com/u/7079908/public_images/open-launch-config-IDE.png)
+![Environment Variable](https://dl.dropboxusercontent.com/u/7079908/public_images/env-variable-IDE.png) 
 ## Things to know
 
 The private beta does not yet support all the features of our public Labs. Please note the following:
@@ -83,6 +90,5 @@ Unlike our public Labs beta, the private beta does not automatically run `npm in
 A public port is exposed for you to test and is displayed at the top left in the following screenshot. However, the `PORT` environment variable is not currently being set. Make sure to explicitly set it in the [environment variable](#environment-variables) section..
 
     PORT=9000
-
 
 
