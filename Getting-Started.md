@@ -8,7 +8,7 @@
    * [[Launch default branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-default-branch-master]]
    * [[Launch specific branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-specific-branch]]
    * [Launch commit](#launching-commit)
-* [[IDE and Terminal|https://github.com/codefresh-io/beta/wiki/Getting-Started#repo-settings]]
+* [IDE and Terminal](#ide-and-terminal)
 
 ## Login
 
@@ -58,6 +58,8 @@ Click on the ![commit-icon](https://dl.dropboxusercontent.com/u/7079908/public_i
 
 ![commit-view](https://dl.dropboxusercontent.com/u/7079908/public_images/commit-launch.png)
 
+## IDE and Terminal
+![IDE](https://dl.dropboxusercontent.com/u/7079908/public_images/IDE.png)
 ## Things to know
 
 The private beta does not yet support all the features of our public Labs. Please note the following:
