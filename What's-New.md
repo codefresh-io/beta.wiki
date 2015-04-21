@@ -1,4 +1,4 @@
-# Private Beta 0.0.8
+## Private Beta 0.0.8
 
 * Bitbucket Support
 * IDE performance issue fix
