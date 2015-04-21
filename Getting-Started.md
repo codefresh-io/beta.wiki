@@ -43,12 +43,13 @@ Add environment variables by entering the variable's name & value then click Add
 
 You may choose to launch the default branch (master), specific branch or any individual commit (SHA).
 ###### Launching default branch (master)
-Launch repo's master by clicking the in both repo's grid & list view
+Launch repo's master branch by clicking the in both repo's grid & list view
 
 ![gird-code](https://dl.dropboxusercontent.com/u/7079908/public_images/grid-code.png) 
 ![list-code](https://dl.dropboxusercontent.com/u/7079908/public_images/list-code.png) 
 
 ###### Launching specific branch
+Browse repo's branches by clicking on the ![branch-icon](https://dl.dropboxusercontent.com/u/7079908/public_images/branch-icon.png) on the selected repo. In the repo's branch view click the 'Code' button on the selected branch
 ###### Launching commit
 When you click the `code` button, your workspace will be launched.
 
