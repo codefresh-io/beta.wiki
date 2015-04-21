@@ -68,8 +68,12 @@ Use the IDE & Terminal interface to interact with your docker container. you can
 ![IDE](https://dl.dropboxusercontent.com/u/7079908/public_images/IDE.png)
 
 As of version 0.0.8 you may change the `launch configuration` settings and `environment variables` in the IDE. 
+Open the launch setting dialog
 
 ![Open launch settings](https://dl.dropboxusercontent.com/u/7079908/public_images/open-launch-config-IDE.png)
+
+Edit environment variable and launch settings
+
 ![Environment Variable](https://dl.dropboxusercontent.com/u/7079908/public_images/env-variable-IDE.png) 
 ## Things to know
 
