@@ -7,7 +7,7 @@
 * [[Launching repo's branch \ PR \ commit|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-repos-branch--pr--commit]]
    * [[Launch default branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-default-branch-master]]
    * [[Launch specific branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-specific-branch]]
-   * [[Launch commit|#launching-commit]]
+   * [Launch commit](#Launching commit)
 * [[IDE and Terminal|https://github.com/codefresh-io/beta/wiki/Getting-Started#repo-settings]]
 
 ## Login
