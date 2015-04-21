@@ -2,6 +2,7 @@
 * [[Browse repos|https://github.com/codefresh-io/beta/wiki/Getting-Started#browse-your-repos]]
 * [[Repo's settings|https://github.com/codefresh-io/beta/wiki/Getting-Started#repo-settings]]
 * [[Launching repo's branch \ PR \ commit|https://github.com/codefresh-io/beta/wiki/Getting-Started#repo-settings]]
+   * Launch default branch
 * [[IDE and Terminal|https://github.com/codefresh-io/beta/wiki/Getting-Started#repo-settings]]
 
 ## Login
@@ -30,8 +31,12 @@ Click on the ![Settings](https://dl.dropboxusercontent.com/u/7079908/public_imag
 ###### Set the auto start script
 ![settings-autostart](https://dl.dropboxusercontent.com/u/7079908/public_images/settings-autostart.png) 
 
-## Open a workspace
+## Launching repo's branch \ PR \ commit
 
+You may choose to launch the default branch (master), specific branch or any individual commit (SHA).
+###### Launching default branch (master)
+###### Launching specific branch
+###### Launching commit
 When you click the `code` button, your workspace will be launched.
 
 ![open](http://images.codefresh.io.s3.amazonaws.com/getting-started/launching.png)
@@ -61,6 +66,5 @@ or
     PORT=9000 node <module>
 
 ![port](http://images.codefresh.io.s3.amazonaws.com/getting-started/port-assignment.png)
-
 
 
