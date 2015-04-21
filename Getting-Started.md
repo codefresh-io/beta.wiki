@@ -6,7 +6,7 @@
    * [[Environment variables|https://github.com/codefresh-io/beta/wiki/Getting-Started#environment-variables]]
 * [[Launching repo's branch \ PR \ commit|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-repos-branch--pr--commit]]
    * [[Launch default branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-default-branch-master]]
-   * [[Launch specific branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-default-branch-master]]
+   * [[Launch specific branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-specific-branch]]
    * [[Launch commit|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-default-branch-master]]
 * [[IDE and Terminal|https://github.com/codefresh-io/beta/wiki/Getting-Started#repo-settings]]
 
@@ -49,7 +49,7 @@ Launch repo's master branch by clicking the in both repo's grid & list view
 ![list-code](https://dl.dropboxusercontent.com/u/7079908/public_images/list-code.png) 
 
 ###### Launching specific branch
-Browse repo's branches by clicking on the ![branch-icon](https://dl.dropboxusercontent.com/u/7079908/public_images/branch-icon.png) on the selected repo. In the repo's branch view click the 'Code' button on the selected branch
+Browse repo's branches by clicking on the  ![branch-icon](https://dl.dropboxusercontent.com/u/7079908/public_images/branch-icon.png) button on the selected repo. In the repo's branch view click the 'Code' button on the selected branch
 ###### Launching commit
 When you click the `code` button, your workspace will be launched.
 
