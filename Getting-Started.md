@@ -26,6 +26,7 @@ Click on the ![Settings](https://dl.dropboxusercontent.com/u/7079908/public_imag
 * Configure the container open ports
 
 ###### Configure the launch configuration
+![settings-autostart](https://dl.dropboxusercontent.com/u/7079908/public_images/settings-launchconfiguration.png) 
 ###### Set the auto start script
 ![settings-autostart](https://dl.dropboxusercontent.com/u/7079908/public_images/settings-autostart.png) 
 
