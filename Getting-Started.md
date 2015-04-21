@@ -50,10 +50,13 @@ Launch repo's master branch by clicking the in both repo's grid & list view
 
 ###### Launching specific branch
 Browse repo's branches by clicking on the  ![branch-icon](https://dl.dropboxusercontent.com/u/7079908/public_images/branch-icon.png) button on the selected repo. In the repo's branch view click the 'Code' button on the selected branch
-###### Launching commit
-When you click the `code` button, your workspace will be launched.
 
-![open](http://images.codefresh.io.s3.amazonaws.com/getting-started/launching.png)
+![branch-view](https://dl.dropboxusercontent.com/u/7079908/public_images/branch-view.png)
+
+###### Launching commit
+Click on the ![commit-icon](https://dl.dropboxusercontent.com/u/7079908/public_images/commit-icon.png) button on the selected branch to browse its commits. In the commits view select the commit and then click on the Code button.
+
+![commit-view](https://dl.dropboxusercontent.com/u/7079908/public_images/commit-launch.png)
 
 ## Things to know
 
