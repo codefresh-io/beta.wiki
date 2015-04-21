@@ -8,7 +8,7 @@
    * [[Launch default branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-default-branch-master]]
    * [[Launch specific branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-specific-branch]]
    * [Launch commit](#launching-commit)
-* [IDE and Terminal](#ide-and-terminal)
+* [IDE and Terminal](https://github.com/codefresh-io/beta/wiki/Getting-Started#ide-and-terminal)
 
 ## Login
 
