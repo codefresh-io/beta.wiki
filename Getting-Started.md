@@ -1,8 +1,13 @@
 * [[Login|https://github.com/codefresh-io/beta/wiki/Getting-Started#login]]
 * [[Browse repos|https://github.com/codefresh-io/beta/wiki/Getting-Started#browse-your-repos]]
 * [[Repo's settings|https://github.com/codefresh-io/beta/wiki/Getting-Started#repo-settings]]
+   * [[Launch default branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-default-branch-master]]
+   * [[Launch default branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-default-branch-master]]
+   * [[Launch default branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-default-branch-master]]
 * [[Launching repo's branch \ PR \ commit|https://github.com/codefresh-io/beta/wiki/Getting-Started#repo-settings]]
-   * Launch default branch
+   * [[Launch default branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-default-branch-master]]
+   * [[Launch specific branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-default-branch-master]]
+   * [[Launch commit|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-default-branch-master]]
 * [[IDE and Terminal|https://github.com/codefresh-io/beta/wiki/Getting-Started#repo-settings]]
 
 ## Login
@@ -66,5 +71,4 @@ or
     PORT=9000 node <module>
 
 ![port](http://images.codefresh.io.s3.amazonaws.com/getting-started/port-assignment.png)
-
 
