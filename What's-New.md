@@ -1,10 +1,10 @@
-## Private Beta 0.0.9 (April 22nd 2015)
+#### Private Beta 0.0.9 (April 22nd 2015)
 
 * Support github orgs
 * Added support to filter branches with pull requests.
 
 
-## Private Beta 0.0.8 (April 19th 2015)
+#### Private Beta 0.0.8 (April 19th 2015)
 
 * Bitbucket Support
 * IDE performance issue fix
