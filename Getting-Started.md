@@ -30,6 +30,7 @@ When you login the first time using your github credentials, github will prompt 
 * Individual (not org) private & public repos that you have a collaboration rights to.
 
 **If you are part of any github org, codefresh will be able to access the org only if the org owner / admin grants access to codefresh.**
+See [here](https://help.github.com/articles/requesting-organization-approval-for-your-authorized-applications/) for more info.
 
 ![github-permissions](https://dl.dropboxusercontent.com/u/7079908/public_images/github-permission.png) 
  
@@ -110,5 +111,4 @@ Unlike our public Labs beta, the private beta does not automatically run `npm in
 A public port is exposed for you to test and is displayed at the top left in the following screenshot. However, the `PORT` environment variable is not currently being set. Make sure to explicitly set it in the [environment variable](#environment-variables) section..
 
     PORT=9000
-
 
