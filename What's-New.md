@@ -2,6 +2,7 @@
 
 * Support github orgs
 * Added support to filter branches with pull requests.
+* Bug fixes
 
 
 #### Private Beta 0.0.8 (April 19th 2015)
