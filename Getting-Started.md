@@ -1,6 +1,6 @@
 * [[Login|https://github.com/codefresh-io/beta/wiki/Getting-Started#login]]
-* [Permissions]()
-   * [Github]()
+* [Permissions](https://github.com/codefresh-io/beta/wiki/Getting-Started#permissions)
+   * [Github](https://github.com/codefresh-io/beta/wiki/Getting-Started#github-permissions)
 * [[Browse repos|https://github.com/codefresh-io/beta/wiki/Getting-Started#browse-your-repos]]
 * [[Repo's settings|https://github.com/codefresh-io/beta/wiki/Getting-Started#repo-settings]]
    * [[Setting up launch configuration|https://github.com/codefresh-io/beta/wiki/Getting-Started#setting-up-launch-configuration]]
@@ -14,11 +14,9 @@
 * [Things to know](https://github.com/codefresh-io/beta/wiki/Getting-Started#things-to-know)
 
 ## Login
-
 Authenticate at http://beta.codefresh.io using your **GitHub** or **Bitbucket** account.
 
 ![login](https://dl.dropboxusercontent.com/u/7079908/public_images/Login.png)
-
 ## Permissions
 
 Codefresh requires access permissions to your github \ bitbucket repos in order:
@@ -31,7 +29,7 @@ When you login the first time using your github credentials, github will prompt 
 * Private & Public repos that you are a contributor on but are NOT part of any org.
 * User info
 If you are part of any github org, codefresh will be able to access the org only if the org owner will grant codefresh access to it.
-![github-permissions]() 
+![github-permissions](https://dl.dropboxusercontent.com/u/7079908/public_images/github-permission.png) 
  
 ## Browse your repos
 
