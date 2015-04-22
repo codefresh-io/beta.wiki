@@ -29,6 +29,7 @@ When you login the first time using your github credentials, github will prompt 
 * Private & Public repos that you are a contributor on but are NOT part of any org.
 * User info
 If you are part of any github org, codefresh will be able to access the org only if the org owner will grant codefresh access to it.
+
 ![github-permissions](https://dl.dropboxusercontent.com/u/7079908/public_images/github-permission.png) 
  
 ## Browse your repos
