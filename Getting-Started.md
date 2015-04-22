@@ -19,16 +19,17 @@ Authenticate at http://beta.codefresh.io using your **GitHub** or **Bitbucket** 
 ![login](https://dl.dropboxusercontent.com/u/7079908/public_images/Login.png)
 ## Permissions
 
-Codefresh requires access permissions to your github \ bitbucket repos in order:
-* Fetch the code and spin it in a container.
-* Allow you to make local changes to the code inside the container, test it and commit back to your repo branch
+Codefresh requires access permissions to your github / bitbucket repos in order:
+* Fetch the code and spin it up in a container.
+* Allow you to make local changes to the code inside the container, test it and commit back to your repo branch.
 
-you can set the level of permissions as describe below
+You can set the level of permissions as described below:
 #### Github permissions
-When you login the first time using your github credentials, github will prompt the below screen. By default codefresh will require access 
-* Private & Public repos that you are a contributor on but are NOT part of any org.
+When you login the first time using your github credentials, github will prompt the below screen. By default codefresh will require access to:
 * User info
-If you are part of any github org, codefresh will be able to access the org only if the org owner will grant codefresh access to it.
+* Individual (not org) private & public repos that you have a collaboration rights to.
+
+**If you are part of any github org, codefresh will be able to access the org only if the org owner / admin grants access to codefresh.**
 
 ![github-permissions](https://dl.dropboxusercontent.com/u/7079908/public_images/github-permission.png) 
  
