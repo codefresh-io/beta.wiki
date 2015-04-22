@@ -33,8 +33,15 @@ When you login the first time using your github credentials, github will prompt 
 
 See [here](https://help.github.com/articles/requesting-organization-approval-for-your-authorized-applications/) for more info.
 
-![github-permissions](https://dl.dropboxusercontent.com/u/7079908/public_images/github-permission.png) 
- 
+![github-permissions](https://dl.dropboxusercontent.com/u/7079908/public_images/github-permission.png)
+
+#### Bitbucket permissions
+When you login the first time using your bitbucket credentials, bitbucket will prompt the below screen. By default codefresh will require read and write access to:
+
+* Individual private & public repos that you have a collaboration rights to.
+
+![bitbucket-permissions](https://dl.dropboxusercontent.com/u/7079908/public_images/bitbucket-permissions.png)
+
 ## Browse your repos
 
 Browse your public & private repos in either grid or list view. Switch between views using the ![View-Mode](https://dl.dropboxusercontent.com/u/7079908/public_images/view-mode.png) button.
