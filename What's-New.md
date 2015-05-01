@@ -1,3 +1,15 @@
+#### Private Beta 0.1.0 (May 1st 2015)
+
+* Chrome extension for github
+* Performance improvements
+* Bug fixes
+
+#### Private Beta 0.0.10 (April 28th 2015)
+
+* Added logs
+* Bug fixes
+
+
 #### Private Beta 0.0.9 (April 22nd 2015)
 
 * Support github orgs
