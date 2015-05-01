@@ -2,7 +2,7 @@
 * [Permissions](https://github.com/codefresh-io/beta/wiki/Getting-Started#permissions)
    * [Github](https://github.com/codefresh-io/beta/wiki/Getting-Started#github-permissions)
    * [Bitbucket](https://github.com/codefresh-io/beta/wiki/Getting-Started#bitbucket-permissions)
-* [[Chrome extension for github|https://github.com/codefresh-io/beta/wiki/chrome-extension-for-github]]
+* [[Chrome extension for github|https://github.com/codefresh-io/beta/wiki/Getting-Started#chrome-extension-for-github]]
 * [[Browse repos|https://github.com/codefresh-io/beta/wiki/Getting-Started#browse-your-repos]]
 * [[Repo's settings|https://github.com/codefresh-io/beta/wiki/Getting-Started#repo-settings]]
    * [[Setting up launch configuration|https://github.com/codefresh-io/beta/wiki/Getting-Started#setting-up-launch-configuration]]
