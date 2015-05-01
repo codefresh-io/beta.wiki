@@ -104,7 +104,9 @@ Edit environment variable and launch settings
 ![Environment Variable](https://dl.dropboxusercontent.com/u/7079908/public_images/env-variable-IDE.png)
 
 ## Providing feedback
-Feedbacks are more than welcome! We are looking forward to hear your feedback and promise to consider them in our backlog. Please try to provide as much info such as what is it that you like or missing, what is your environment, etc..
+Feedbacks are more than welcome! We are looking forward to hear your feedback and promise to consider them in our backlog.
+Please try to provide as much info such as 'what is it that you like or missing?', 'what is your environment', etc..
+
 Please provide your feedback [here](http://goo.gl/forms/VsYVK7tnfl)
  
 ## Things to know
