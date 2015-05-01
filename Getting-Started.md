@@ -2,6 +2,7 @@
 * [Permissions](https://github.com/codefresh-io/beta/wiki/Getting-Started#permissions)
    * [Github](https://github.com/codefresh-io/beta/wiki/Getting-Started#github-permissions)
    * [Bitbucket](https://github.com/codefresh-io/beta/wiki/Getting-Started#bitbucket-permissions)
+* [[Chrome extension for github|https://github.com/codefresh-io/beta/wiki/chrome-extension-for-github]]
 * [[Browse repos|https://github.com/codefresh-io/beta/wiki/Getting-Started#browse-your-repos]]
 * [[Repo's settings|https://github.com/codefresh-io/beta/wiki/Getting-Started#repo-settings]]
    * [[Setting up launch configuration|https://github.com/codefresh-io/beta/wiki/Getting-Started#setting-up-launch-configuration]]
@@ -12,7 +13,7 @@
    * [[Launch specific branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-specific-branch]]
    * [Launch commit](#launching-commit)
 * [IDE and Terminal](https://github.com/codefresh-io/beta/wiki/Getting-Started#ide-and-terminal)
-* [Providing feedback](https://github.com/codefresh-io/beta/wiki/Getting-Started#providing-feedback)
+* [[Providing feedback|https://github.com/codefresh-io/beta/wiki/Getting-Started#providing-feedback]]
 * [Things to know](https://github.com/codefresh-io/beta/wiki/Getting-Started#things-to-know)
 
 ## Login
@@ -44,6 +45,10 @@ When you login the first time using your bitbucket credentials, bitbucket will p
 
 ![bitbucket-permissions](https://dl.dropboxusercontent.com/u/7079908/public_images/bitbucket-permissions.png)
 
+## Chrome extension for github
+
+Codefresh chrome extension for github allows you to launch any github repo, branch or PR directly from the github UI.
+you may find a video that walks through the codefresh chrome functionality [here]().
 ## Browse your repos
 
 Browse your public & private repos in either grid or list view. Switch between views using the ![View-Mode](https://dl.dropboxusercontent.com/u/7079908/public_images/view-mode.png) button.
