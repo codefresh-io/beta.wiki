@@ -12,6 +12,7 @@
    * [[Launch specific branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-specific-branch]]
    * [Launch commit](#launching-commit)
 * [IDE and Terminal](https://github.com/codefresh-io/beta/wiki/Getting-Started#ide-and-terminal)
+* [Providing feedback](https://github.com/codefresh-io/beta/wiki/Getting-Started#providing-feedback)
 * [Things to know](https://github.com/codefresh-io/beta/wiki/Getting-Started#things-to-know)
 
 ## Login
@@ -100,7 +101,12 @@ Open the launch setting dialog
 
 Edit environment variable and launch settings
 
-![Environment Variable](https://dl.dropboxusercontent.com/u/7079908/public_images/env-variable-IDE.png) 
+![Environment Variable](https://dl.dropboxusercontent.com/u/7079908/public_images/env-variable-IDE.png)
+
+## Providing feedback
+Feedbacks are more than welcome! We are looking forward to hear your feedback and promise to consider them in our backlog. Please try to provide as much info such as what is it that you like or missing, what is your environment, etc..
+Please provide your feedback [here](http://goo.gl/forms/VsYVK7tnfl)
+ 
 ## Things to know
 
 The private beta does not yet support all the features of our public Labs. Please note the following:
@@ -120,4 +126,3 @@ Unlike our public Labs beta, the private beta does not automatically run `npm in
 A public port is exposed for you to test and is displayed at the top left in the following screenshot. However, the `PORT` environment variable is not currently being set. Make sure to explicitly set it in the [environment variable](#environment-variables) section..
 
     PORT=9000
-
