@@ -45,10 +45,14 @@ When you login the first time using your bitbucket credentials, bitbucket will p
 
 ![bitbucket-permissions](https://dl.dropboxusercontent.com/u/7079908/public_images/bitbucket-permissions.png)
 
-## Chrome extension for github
+## Codefresh for GitHub
 
-Codefresh chrome extension for github allows you to launch any github repo, branch or PR directly from the github UI.
-you may find a video that walks through the codefresh chrome functionality [here]().
+Codefresh for GitHub is a chrome extension that lets you launch any version of any branch of your repo, including pull request, directly from your GitHub page.
+
+You can install the extension from the [Chrome Web Store](https://chrome.google.com/webstore/detail/codefresh-for-github/bdbdcgnbjmoojfgeolbplollpmobjcge).
+
+You can also watch a video that provides a brief introduction to the extension's functionality [here](https://www.youtube.com/watch?v=Fb0oYqBOOj4).
+
 ## Browse your repos
 
 Browse your public & private repos in either grid or list view. Switch between views using the ![View-Mode](https://dl.dropboxusercontent.com/u/7079908/public_images/view-mode.png) button.
