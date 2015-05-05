@@ -13,7 +13,7 @@
    * [Launch specific branch](#launching-specific-branch)
    * [Launch commit](#launching-commit)
 * [IDE and Terminal](#ide-and-terminal)
-* [Providing feedback](#providing-feedback}
+* [Providing feedback](#providing-feedback)
 * [Things to know](#things-to-know)
 
 ## Login
