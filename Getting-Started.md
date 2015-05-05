@@ -1,6 +1,6 @@
 * [Overview](#overview)
 * [Codefresh for GitHub](#codefresh-for-github)
-* [Login](#login)
+* [Login](#login-using-codefresh-website)
 * [Permissions](#permissions)
    * [Github](#github-permissions)
    * [Bitbucket](#bitbucket-permissions)
@@ -29,7 +29,9 @@ You can install the extension from the [Chrome Web Store](https://chrome.google.
 
 You can also watch a video that provides a brief introduction to the extension's functionality [here](https://www.youtube.com/watch?v=Fb0oYqBOOj4).
 
-## Login
+## Login using Codefresh website
+You can launch your repos using the Codefresh website.
+
 Authenticate at http://beta.codefresh.io using your **GitHub** or **Bitbucket** account.
 
 ![login](https://dl.dropboxusercontent.com/u/7079908/public_images/Login.png)
