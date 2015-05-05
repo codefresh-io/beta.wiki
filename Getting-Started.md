@@ -1,6 +1,6 @@
 * [Login](#login)
 * [Permissions](#permissions)
-   * [Github](#Github-permissions)
+   * [Github](#github-permissions)
    * [Bitbucket](#bitbucket-permissions)
 * [Codefresh for GitHub](#Codefresh-for-Github)
 * [Browse your repos](#Browse-your-repos)
