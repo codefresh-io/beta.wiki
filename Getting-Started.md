@@ -29,7 +29,7 @@ You can install the extension from the [Chrome Web Store](https://chrome.google.
 
 You can also watch a video that provides a brief introduction to the extension's functionality [here](https://www.youtube.com/watch?v=Fb0oYqBOOj4).
 
-When you authorized Codefresh to access your GitHub account, the process and permissions required are the same as described in the following section.
+When you authorized Codefresh to access your GitHub account, the process and permissions required are the same as the ones described for accessing GitHub from the Codefresh website in the following section.
 
 ## Codefresh website
 You can launch your repos using the Codefresh website.
