@@ -1,8 +1,9 @@
+* [Overview](#overview)
+* [Codefresh for GitHub](#codefresh-for-github)
 * [Login](#login)
 * [Permissions](#permissions)
    * [Github](#github-permissions)
    * [Bitbucket](#bitbucket-permissions)
-* [Codefresh for GitHub](#codefresh-for-github)
 * [Browse your repos](#browse-your-repos)
 * [Repo's settings](#repo-settings)
    * [Setting up launch configuration](#setting-up-launch-configuration)
@@ -15,6 +16,18 @@
 * [IDE and Terminal](#ide-and-terminal)
 * [Providing feedback](#providing-feedback)
 * [Things to know](#things-to-know)
+
+## Overview
+
+We now support two ways of using Codefresh. You can install the **Codefresh for GitHub** chrome extension to launch Docker-based environments for your repos directly from the GitHub user interface, or you can use the Codefresh website for launching. Both ways are described below.
+
+## Codefresh for GitHub
+
+Codefresh for GitHub is a chrome extension that lets you launch any version of any branch of your repo, including pull request, directly from your GitHub page.
+
+You can install the extension from the [Chrome Web Store](https://chrome.google.com/webstore/detail/codefresh-for-github/bdbdcgnbjmoojfgeolbplollpmobjcge).
+
+You can also watch a video that provides a brief introduction to the extension's functionality [here](https://www.youtube.com/watch?v=Fb0oYqBOOj4).
 
 ## Login
 Authenticate at http://beta.codefresh.io using your **GitHub** or **Bitbucket** account.
@@ -44,14 +57,6 @@ When you login the first time using your bitbucket credentials, bitbucket will p
 * Individual private & public repos that you have a collaboration rights to.
 
 ![bitbucket-permissions](https://dl.dropboxusercontent.com/u/7079908/public_images/bitbucket-permissions.png)
-
-## Codefresh for GitHub
-
-Codefresh for GitHub is a chrome extension that lets you launch any version of any branch of your repo, including pull request, directly from your GitHub page.
-
-You can install the extension from the [Chrome Web Store](https://chrome.google.com/webstore/detail/codefresh-for-github/bdbdcgnbjmoojfgeolbplollpmobjcge).
-
-You can also watch a video that provides a brief introduction to the extension's functionality [here](https://www.youtube.com/watch?v=Fb0oYqBOOj4).
 
 ## Browse your repos
 
