@@ -1,9 +1,9 @@
-* [[Login|https://github.com/codefresh-io/beta/wiki/Getting-Started#login]]
-* [Permissions](https://github.com/codefresh-io/beta/wiki/Getting-Started#permissions)
-   * [Github](https://github.com/codefresh-io/beta/wiki/Getting-Started#github-permissions)
-   * [Bitbucket](https://github.com/codefresh-io/beta/wiki/Getting-Started#bitbucket-permissions)
-* [[Codefresh for GitHub|https://github.com/codefresh-io/beta/wiki/Getting-Started#codefresh-for-github]]
-* [[Browse repos|https://github.com/codefresh-io/beta/wiki/Getting-Started#browse-your-repos]]
+* [Login](#Login)
+* [Permissions](#permissions)
+   * [Github](#github-permissions)
+   * [Bitbucket](#bitbucket-permissions)
+* [Codefresh for GitHub](#Codefresh-for-Github)
+* [Browse repos](#Browse-your-repos)
 * [[Repo's settings|https://github.com/codefresh-io/beta/wiki/Getting-Started#repo-settings]]
    * [[Setting up launch configuration|https://github.com/codefresh-io/beta/wiki/Getting-Started#setting-up-launch-configuration]]
    * [[Setting up auto start script|https://github.com/codefresh-io/beta/wiki/Getting-Started#setting-up-auto-start-script]]
