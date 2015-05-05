@@ -9,12 +9,12 @@
    * [Setting up auto start script](#setting-up-auto-start-script)
    * [Environment variables](#environment-variables)
 * [Launching any commit](#launching-any-commit)
-   * [[Launch default branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-default-branch-master]]
-   * [[Launch specific branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-specific-branch]]
+   * [Launch default branch](#launching-default-branch-master)
+   * [Launch specific branch](#launching-specific-branch)
    * [Launch commit](#launching-commit)
-* [IDE and Terminal](https://github.com/codefresh-io/beta/wiki/Getting-Started#ide-and-terminal)
-* [[Providing feedback|https://github.com/codefresh-io/beta/wiki/Getting-Started#providing-feedback]]
-* [Things to know](https://github.com/codefresh-io/beta/wiki/Getting-Started#things-to-know)
+* [IDE and Terminal](#ide-and-terminal)
+* [Providing feedback](#providing-feedback}
+* [Things to know](#things-to-know)
 
 ## Login
 Authenticate at http://beta.codefresh.io using your **GitHub** or **Bitbucket** account.
