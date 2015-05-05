@@ -8,7 +8,7 @@
    * [Setting up launch configuration](#setting-up-launch-configuration)
    * [Setting up auto start script](#setting-up-auto-start-script)
    * [Environment variables](#environment-variables)
-* [Launching any commit](#launching-repos-branch--pr--commit)
+* [Launching any commit](#launching-any-commit)
    * [[Launch default branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-default-branch-master]]
    * [[Launch specific branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-specific-branch]]
    * [Launch commit](#launching-commit)
@@ -79,7 +79,7 @@ Add environment variables by entering the variable's name & value then click Add
 
 you may change the environment variables also from within the IDE. For more info please refer to [IDE & Terminal](https://github.com/codefresh-io/beta/wiki/Getting-Started#ide-and-terminal)
 
-## Launching repo's branch \ PR \ commit
+## Launching any commit
 
 You may choose to launch the default branch (master), specific branch or any individual commit (SHA).
 #### Launching default branch (master)
