@@ -5,10 +5,10 @@
 * [Codefresh for GitHub](#codefresh-for-github)
 * [Browse your repos](#browse-your-repos)
 * [Repo's settings](#repo-settings)
-   * [[Setting up launch configuration|https://github.com/codefresh-io/beta/wiki/Getting-Started#setting-up-launch-configuration]]
-   * [[Setting up auto start script|https://github.com/codefresh-io/beta/wiki/Getting-Started#setting-up-auto-start-script]]
-   * [[Environment variables|https://github.com/codefresh-io/beta/wiki/Getting-Started#environment-variables]]
-* [[Launching repo's branch \ PR \ commit|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-repos-branch--pr--commit]]
+   * [Setting up launch configuration](#setting-up-launch-configuration)
+   * [Setting up auto start script](#setting-up-auto-start-script)
+   * [Environment variables](#environment-variables)
+* [Launching any commit](#launching-repos-branch--pr--commit)
    * [[Launch default branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-default-branch-master]]
    * [[Launch specific branch|https://github.com/codefresh-io/beta/wiki/Getting-Started#launching-specific-branch]]
    * [Launch commit](#launching-commit)
