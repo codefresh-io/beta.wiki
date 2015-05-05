@@ -1,4 +1,4 @@
-* [Login](#Login)
+* [Login](#login)
 * [Permissions](#permissions)
    * [Github](#Github-permissions)
    * [Bitbucket](#bitbucket-permissions)
