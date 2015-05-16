@@ -1,3 +1,10 @@
+#### Private Beta 0.1.1 (May 15th 2015)
+
+* Awareness features in the github extension 
+* Support for io.js (to enable change engine in package.json to iojs) 
+* Launch settings displayed and can be changed when user launch a repo for the 1st time
+* Bug fixes
+
 #### Private Beta 0.1.0 (May 1st 2015)
 
 * Chrome extension for github
