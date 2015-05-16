@@ -1,7 +1,8 @@
 #### Private Beta 0.1.1 (May 15th 2015)
 
 * Awareness features in the github extension 
-* Support for io.js (to enable change engine in package.json to iojs) 
+* Added support for io.js (to enable change engine in package.json to iojs) 
+* User can launch the application directly without launching the IDE
 * Launch settings displayed and can be changed when user launch a repo for the 1st time
 * Bug fixes
 
