@@ -1,3 +1,7 @@
+#### Private Beta 0.1.2 (May 17th 2015)
+
+* Bug fixes
+
 #### Private Beta 0.1.1 (May 15th 2015)
 
 * Awareness features in the github extension 
