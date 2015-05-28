@@ -2,8 +2,6 @@
 * added details logs when codeit/testit use case is running. sub logs for each step is shown.
 * Bug fixes
 
-* Bug fixes
-
 #### Private Beta 0.1.2 (May 17th 2015)
 
 * Bug fixes
