@@ -1,5 +1,5 @@
 #### Private Beta 0.0.18 (May 28th 2015)
-* added details logs when codeit/testit use case is running. sub logs for each step is shown.
+* Added detailed logs when docker image is being created. sub logs for each step is shown.
 * Bug fixes
 
 #### Private Beta 0.1.2 (May 17th 2015)
